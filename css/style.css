@@ -13,18 +13,24 @@ body {
     background-color: black;
     width: 100%;
     padding: 15px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
 }
 
 .container {
     display: flex;
     flex-direction: column;
     margin: 30px;
+    padding-top: 100px;
+    padding-bottom: 80px;
 }
 
 .card {
     background-color: black;
     padding: 15px;
     border-radius: 16px;
+    margin-top: 10px;
 }
 
 .row {
@@ -69,4 +75,53 @@ body {
 .row-buttons img {
     width: 48px;
     height: 48px;
+}
+
+.hidden {
+    display: none;
+}
+
+.window-create {
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    background-color: black;
+    border-radius: 16px;
+    margin: 0 24px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    text-align: center;
+    padding: 0 16px;
+}
+
+.inputs input {
+    padding: 16px;
+    border-radius: 16px;
+    border: none;
+    margin-top: 32px;
+    align-content: center;
+    background-color: aliceblue;
+    color: black;
+}
+
+.row-btn-window {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 16px 0;
+    padding: 0 16px;
+}
+
+.row-btn-window button {
+    border: none;
+    outline: none;
+    width: 96px;
+    height: 32px;
+    border-radius: 16px;
+    background-color: aliceblue;
+    color: black;
 }
